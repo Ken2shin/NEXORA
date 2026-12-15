@@ -8,7 +8,7 @@ Plataforma SaaS empresarial construida para la gestión de servicios corporativo
 
 ## 1. Stack Tecnológico
 
-- **Frontend:** Vue.js 3 (Composition API, `<script setup>`), TypeScript en modo estricto, Vite, Pinia, Vue Router.
+- **Frontend:** Vue.js 3  y Tailwind CSS (Composition API, `<script setup>`), TypeScript en modo estricto, Vite, Pinia, Vue Router.
 - **Iconografía e Identidad:** Lucide Icons, Logotipo SVG corporativo original con degradado eléctrico y estrella dorada.
 - **Validaciones:** Zod schemas centralizados.
 - **Base de Datos:** PostgreSQL, triggers y funciones atómicas.
