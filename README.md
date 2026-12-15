@@ -11,9 +11,9 @@ Plataforma SaaS empresarial construida para la gestión de servicios corporativo
 - **Frontend:** Vue.js 3 (Composition API, `<script setup>`), TypeScript en modo estricto, Vite, Pinia, Vue Router.
 - **Iconografía e Identidad:** Lucide Icons, Logotipo SVG corporativo original con degradado eléctrico y estrella dorada.
 - **Validaciones:** Zod schemas centralizados.
-- **Base de Datos:** PostgreSQL sobre infraestructura Supabase con Row Level Security (RLS), triggers y funciones atómicas.
+- **Base de Datos:** PostgreSQL, triggers y funciones atómicas.
 - **Infraestructura:** Vercel CDN, cabeceras HTTP de seguridad (HSTS, CSP, X-Frame-Options, X-Content-Type-Options).
-- **Pruebas:** Vitest (unitarias, integración y seguridad OWASP).
+- **Pruebas:** Vitest unitarias, integración y seguridad OWASP.
 
 ---
 
